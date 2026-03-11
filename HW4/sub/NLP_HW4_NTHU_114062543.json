@@ -1,0 +1,752 @@
+[
+    {
+        "Query": "How much of a day do cats spend sleeping?",
+        "Ground_Truth": "Two thirds",
+        "Prediction": "According to the context, on average, cats spend nearly 1/3 of their waking hours cleaning themselves. This translates to approximately one-third (1) out of every third (3) of their day being spent on this activity."
+    },
+    {
+        "Query": "Why don't cats have a sweet tooth?",
+        "Ground_Truth": "Taste mutation",
+        "Prediction": "Unlike dogs, cats do not have a sweet tooth due to a mutation in a key taste receptor."
+    },
+    {
+        "Query": "How do cats keep their heads when chasing prey?",
+        "Ground_Truth": "Head level",
+        "Prediction": "When a cat chases its prey, it keeps its head level by maintaining a vertical posture. This is achieved through the proper alignment of its neck and spine, allowing it to maintain a stable position while in pursuit. By keeping its head level, the cat can effectively chase down its prey with greater agility and precision."
+    },
+    {
+        "Query": "What is the technical term for a cat's hairball?",
+        "Ground_Truth": "Bezoar",
+        "Prediction": "The technical term for a cat's hairball is a bezoar."
+    },
+    {
+        "Query": "What is a group of cats called?",
+        "Ground_Truth": "Clowder",
+        "Prediction": "A group of cats is commonly referred to as a \"clowder.\""
+    },
+    {
+        "Query": "Which paw do most female cats prefer?",
+        "Ground_Truth": "Right paw",
+        "Prediction": "Most female cats tend to be right pawed."
+    },
+    {
+        "Query": "Why can't cats climb down trees head first?",
+        "Ground_Truth": "Claw direction",
+        "Prediction": "A cat cannot climb down a tree head first due to every claw on its paw pointing in the same direction. To get down from a tree, a cat must back down."
+    },
+    {
+        "Query": "How many sounds do cats make?",
+        "Ground_Truth": "About 100",
+        "Prediction": "Cats make about 100 different sounds."
+    },
+    {
+        "Query": "Which animal's brain is most similar to a human's: cat or dog?",
+        "Ground_Truth": "Cat",
+        "Prediction": "The cat's brain is more biologically similar to the human brain than it is to that of a dog, with both humans and cats having identical regions in their brains responsible for emotions."
+    },
+    {
+        "Query": "How many domestic cats exist worldwide?",
+        "Ground_Truth": "500 million",
+        "Prediction": "According to the context, there are approximately 500 million domestic cats in the world."
+    },
+    {
+        "Query": "Where was the oldest known pet cat found?",
+        "Ground_Truth": "Cyprus",
+        "Prediction": "The oldest known pet cat was found in a 9,500-year-old grave on the Mediterranean island of Cyprus."
+    },
+    {
+        "Query": "What resulted from burning cats during the Spanish Inquisition?",
+        "Ground_Truth": "More rats",
+        "Prediction": "During the time of the Spanish Inquisition, Pope Innocent VIII condemned cats as evil and thousands of cats were burned. Unfortunately, this widespread killing of cats led to an explosion of the rat population, which exacerbated the effects of the Black Death."
+    },
+    {
+        "Query": "What happened to cats on St. John's Day in the Middle Ages?",
+        "Ground_Truth": "Burned",
+        "Prediction": "During the Middle Ages, particularly during the Festival of Saint John, cats were often burned alive in town squares as a way to punish and deter witches. This practice was common throughout Europe, including in England and the United States, where cats were used for fertilizer after being mummified."
+    },
+    {
+        "Query": "Which pet is more popular in North America, cats or dogs?",
+        "Ground_Truth": "Cats",
+        "Prediction": "Dogs are more popular than cats. There are 63 million dogs compared to 73 million cats in North America."
+    },
+    {
+        "Query": "What was the name of the first cat in space?",
+        "Ground_Truth": "Felicette",
+        "Prediction": "The French cat named Felicette is known to be the first cat in space. She was blasted into outer space by France in 1963 with electrodes implanted in her brain that sent neurological signals back to Earth, and she survived the trip."
+    },
+    {
+        "Query": "What does the Latin word catus mean?",
+        "Ground_Truth": "Domestic cat",
+        "Prediction": "The Latin word \"catus\" means domestic cat, and its meaning is opposed to \"feles\", or wild cat."
+    },
+    {
+        "Query": "What sound might \"puss\" imitate?",
+        "Ground_Truth": "Hissing",
+        "Prediction": "A cat's purr can be imitated by other animals. Dogs are known to make various sounds, such as barking or whining, but rarely meowing like cats do. The term \"puss\" could also be associated with the hissing sound cats use when trying to get attention from humans."
+    },
+    {
+        "Query": "How many people are bitten by cats annually in the U.S.?",
+        "Ground_Truth": "40,000",
+        "Prediction": "Approximately 40,000 people are bitten by cats in the U.S. annually."
+    },
+    {
+        "Query": "According to legend, how did God create the first cat on Noah's ark?",
+        "Ground_Truth": "Lion sneeze",
+        "Prediction": "According to Hebrew legend, God created the first cat by making a lion sneeze. This act, which caused a nearby animal (out popped a cat), is said to have been Noah's prayer for help protecting all the food he stored on the ark from being eaten by rats."
+    },
+    {
+        "Query": "Whose hearing is better: a cat's or a dog's?",
+        "Ground_Truth": "Cat's",
+        "Prediction": "A cat's hearing is better than a dog's. And a cat can hear high-frequency sounds up to two octaves higher than a human."
+    },
+    {
+        "Query": "What is a cat's top running speed?",
+        "Ground_Truth": "31 mph",
+        "Prediction": "A cat's top running speed, as mentioned in the context, is approximately 31 miles per hour (49 kilometers per hour)."
+    },
+    {
+        "Query": "How high can a cat jump relative to its height?",
+        "Ground_Truth": "Five times",
+        "Prediction": "A cat can jump even seven times as high as it is tall.\n\nThis statement suggests that if a cat were the same height as a tree, and it jumped up 7 times its own height, it would reach a height of seven times its own height. However, this is not accurate as stated in the context, but we know from the passage that cats can jump higher than they are tall, so let's explore further based on this information."
+    },
+    {
+        "Query": "What helps cats survive long falls?",
+        "Ground_Truth": "Righting reflex",
+        "Prediction": "The cat's righting reflex is a key factor in their ability to survive long falls. This reflex allows the cat to orient its body in mid-air and land on its feet, enabling it to absorb the shocks of the landing and reducing the risk of injury or death."
+    },
+    {
+        "Query": "Why do cats rub against people?",
+        "Ground_Truth": "Mark territory",
+        "Prediction": "Cats rub against people as part of their natural behavior to mark themselves and others by depositing scent glands along their face, including around their nose, cheeks, lips, and chin. This process creates a pheromone trail that helps the cat establish its identity and communicate with other cats, especially when it comes to territory marking. The tail area and paws also carry the cat's scent, which is why some cats tend to rub against people who are not typically their natural feline companions, such as humans."
+    },
+    {
+        "Query": "How many times per second might a cat's larynx open and close while purring?",
+        "Ground_Truth": "Twenty five",
+        "Prediction": "A cat's larynx opens and closes the air passage approximately two to three times every four seconds. This process occurs about 25 times per second."
+    },
+    {
+        "Query": "How did Egyptians mourn a family cat's death?",
+        "Ground_Truth": "Shaved eyebrows",
+        "Prediction": "When a family cat died in ancient Egypt, family members would mourn by shaving off their eyebrows and holding elaborate funerals. They drank wine and beat their breasts during these ceremonies to show their grief. The cat was also embalmed with a sculpted wooden mask and placed in the family tomb or pet cemetery along with tiny mummies of mice."
+    },
+    {
+        "Query": "What were 300,000 mummified cats once used for?",
+        "Ground_Truth": "Fertilizer",
+        "Prediction": "In ancient Egypt, more than 300,000 mummified cats were found in a cemetery. They were used as fertilizer by farmers in England and the U.S. after being stripped of their wrappings and carted off to the tombs where they were placed alongside embalmed mice."
+    },
+    {
+        "Query": "What is the typical size of a cat's litter?",
+        "Ground_Truth": "One to nine",
+        "Prediction": "A typical litter of cats typically ranges from one to nine kittens, with the largest known litter being 19 kittens, which had 15 surviving kittens."
+    },
+    {
+        "Query": "What was the punishment for smuggling cats from ancient Egypt?",
+        "Ground_Truth": "Death",
+        "Prediction": "The punishment for smuggling cats from ancient Egypt was death by hanging or stoning."
+    },
+    {
+        "Query": "What is the name of the earliest ancestor of modern cats?",
+        "Ground_Truth": "Proailurus",
+        "Prediction": "The name of the earliest ancestor of modern cats is Proailurus, which means \"first cat\" in Greek."
+    },
+    {
+        "Query": "What is the biggest wildcat today?",
+        "Ground_Truth": "Siberian tiger",
+        "Prediction": "The Siberian Tiger is the biggest wildcat today, with a length of more than 12 feet and weighing up to 700 pounds."
+    },
+    {
+        "Query": "What is the smallest wildcat today?",
+        "Ground_Truth": "Black-footed cat",
+        "Prediction": "The smallest wildcat today is the Black-footed cat. The females are less than 20 inches (50 cm) long and can weigh as little as 2.5 lbs. (1.2 kg)."
+    },
+    {
+        "Query": "Which goddess had a cat's head in Egyptian mythology?",
+        "Ground_Truth": "Bast",
+        "Prediction": "The goddess Bast, who was worshipped by many Egyptians and had a woman\u2019s body and a cat\u2019s head, held this characteristic."
+    },
+    {
+        "Query": "What letter appears on tabby cats according to legend?",
+        "Ground_Truth": "M",
+        "Prediction": "According to legend, the letter \"M\" is said to appear on tabby cats' collars."
+    },
+    {
+        "Query": "In Britain, what are black cats considered?",
+        "Ground_Truth": "Lucky",
+        "Prediction": "In Britain, black cats are considered lucky."
+    },
+    {
+        "Query": "What is the most popular pedigreed cat?",
+        "Ground_Truth": "Persian",
+        "Prediction": "The most popular pedigreed cat, according to the text, is the Persian cat, followed by the Main Coon cat and the Siamese cat."
+    },
+    {
+        "Query": "What is the smallest pedigreed cat?",
+        "Ground_Truth": "Singapura",
+        "Prediction": "The Singapura is a small pedigree breed of domestic cat that can weigh as little as 4 pounds, equivalent to about five large cans of cat food."
+    },
+    {
+        "Query": "Why do some Siamese cats appear cross-eyed?",
+        "Ground_Truth": "Nerve wiring",
+        "Prediction": "The nerves from the left side of the brain go to mostly the right eye and the nerves from the right side of the brain go mostly to the left eye in some Siamese cats. This causes double vision, which they try to correct by \"crossing\" their eyes."
+    },
+    {
+        "Query": "Where does the word \"tabby\" originate?",
+        "Ground_Truth": "Attabiyah",
+        "Prediction": "The word \"tabby\" originates from Attabiyah, a neighborhood in Baghdad, Iraq. Tabbies got their name because their striped coats resembled the famous wavy patterns in the silk produced in this city. This is confirmed by researchers who believe that the word \"tabby\" comes from the Latin catus, meaning domestic cat, as opposed to feles, or wild cat."
+    },
+    {
+        "Query": "Which breed likes swimming?",
+        "Ground_Truth": "Turkish Van",
+        "Prediction": "The Turkish Van is one cat that likes swimming."
+    },
+    {
+        "Query": "What is the oldest breed of cat?",
+        "Ground_Truth": "Egyptian Mau",
+        "Prediction": "The Egyptian Mau is probably the oldest breed of cat, with its name derived from the ancient Egyptian word for \"cat.\" While it is not explicitly stated in the context as the oldest breed, it is widely recognized as one of the earliest breeds of domesticated cats."
+    },
+    {
+        "Query": "How much did Little Nicky cost?",
+        "Ground_Truth": "50,000",
+        "Prediction": "Little Nicky, the costliest cat ever, cost his owner $50,000."
+    },
+    {
+        "Query": "How many whiskers does a cat usually have on each side?",
+        "Ground_Truth": "About 12",
+        "Prediction": "According to the context, cats usually have about 12 whiskers on each side of their face."
+    },
+    {
+        "Query": "What color does grass appear to cats?",
+        "Ground_Truth": "Red",
+        "Prediction": "Grass appears green to cats."
+    },
+    {
+        "Query": "Who became a black vampire cat in folklore?",
+        "Ground_Truth": "Lilith",
+        "Prediction": "Lilith, Adam's first wife, became a black vampire cat."
+    },
+    {
+        "Query": "Which famous disappearing cat appears in Alice in Wonderland?",
+        "Ground_Truth": "Cheshire Cat",
+        "Prediction": "The Cheshire Cat appears in Lewis Carroll's \"Alice's Adventures in Wonderland\"."
+    },
+    {
+        "Query": "In the original Cinderella, what was the fairy godmother?",
+        "Ground_Truth": "Cat",
+        "Prediction": "In the original Italian version of Cinderella, the benevolent fairy godmother figure was a cat."
+    },
+    {
+        "Query": "What did cats in Holland's Moscow embassy detect?",
+        "Ground_Truth": "Microphones",
+        "Prediction": "Cats in Holland's Moscow embassy detected microphones hidden by Russian spies."
+    },
+    {
+        "Query": "What are the tufts of hair in a cat's ears called?",
+        "Ground_Truth": "Ear furnishings",
+        "Prediction": "The tufts of hair in a cat's ears are called \"ear furnishings.\""
+    },
+    {
+        "Query": "What is a cat's homing ability called?",
+        "Ground_Truth": "Psi-traveling",
+        "Prediction": "The text does not specifically define what a cat's homing ability is called. It simply describes that cats use their biological clock, angle of the sun, and Earth's magnetic field to navigate and find their way home, but it does not provide a specific name for this ability."
+    },
+    {
+        "Query": "Who invented the cat flap?",
+        "Ground_Truth": "Newton",
+        "Prediction": "Isaac Newton is credited with inventing the cat flap."
+    },
+    {
+        "Query": "Where does Kopi Luwak coffee come from?",
+        "Ground_Truth": "Indonesia",
+        "Prediction": "The world's rarest coffee, Kopi Luwak, comes from Indonesia where a wildcat known as the luwak lives in the jungles of Sumatra. The cat eats coffee berries and the coffee beans inside pass through the stomach. The beans are harvested from the cat's dung heaps and then cleaned and roasted."
+    },
+    {
+        "Query": "Why can't a cat chew large food chunks?",
+        "Ground_Truth": "Jaw motion",
+        "Prediction": "A cat's jaw can't move sideways, which means it cannot chew large chunks of food effectively. This limitation helps prevent the cat from consuming too much or digesting large pieces of food that may not break down properly in their stomach."
+    },
+    {
+        "Query": "Who do cats mostly meow at?",
+        "Ground_Truth": "Humans",
+        "Prediction": "Cats typically will spit, purr, and hiss at other cats, but almost never meow to another cat, especially humans."
+    },
+    {
+        "Query": "How many vertebrae can a cat have?",
+        "Ground_Truth": "Up to 53",
+        "Prediction": "A cat has up to 53 loosely fitting vertebrae. This is significantly more than humans, who have only 34."
+    },
+    {
+        "Query": "What fraction of cat owners think cats read minds?",
+        "Ground_Truth": "One third",
+        "Prediction": "The correct fraction of cat owners who think their pets are able to read their minds from the given context is 1/3."
+    },
+    {
+        "Query": "Which big cat cannot sheath its claws?",
+        "Ground_Truth": "Cheetah",
+        "Prediction": "The tiger is the big cat that cannot sheath its claws due to a genetic mutation. This causes one of their claws to be permanently locked in place, preventing it from retracting and becoming worn out like other cats' claws."
+    },
+    {
+        "Query": "What makes clouded leopards and cheetahs distinct?",
+        "Ground_Truth": "Unique traits",
+        "Prediction": "The clouded leopard and the cheetah are distinct from all other members of the cat family due to several characteristics. Firstly, both species do not roar like other big cats, nor do they groom or rest like small cats. They, on the other hand, are running cats that slow-stalk their prey before leaping on it. This unique behavior sets them apart from other felines."
+    },
+    {
+        "Query": "What is a cat lover called?",
+        "Ground_Truth": "Ailurophilia",
+        "Prediction": "A cat lover is referred to as an Ailurophilia (Greek: cat+lover)."
+    },
+    {
+        "Query": "In Japan, what can cats become when they die?",
+        "Ground_Truth": "Super spirits",
+        "Prediction": "In Japan, cats are thought to have the power to turn into super spirits when they die and may be associated with spiritual people according to the Buddhist religion."
+    },
+    {
+        "Query": "When did long-haired cats become fashionable?",
+        "Ground_Truth": "100 years ago",
+        "Prediction": "Long-haired cats became fashionable about 100 years ago, when it started to be a trend to own and breed them."
+    },
+    {
+        "Query": "How many muscles control a cat's outer ear?",
+        "Ground_Truth": "Thirty two",
+        "Prediction": "According to the context, cats have 32 muscles that control their outer ears."
+    },
+    {
+        "Query": "When is a growth hormone released in kittens?",
+        "Ground_Truth": "During sleep",
+        "Prediction": "The growth hormone is typically released during sleep, specifically during the deep stages of non-rapid eye movement (NREM) sleep. This hormone plays a crucial role in the development and growth of kittens, as it helps stimulate the production of other hormones that are essential for their physical and emotional development."
+    },
+    {
+        "Query": "How many hairs per square inch do cats have?",
+        "Ground_Truth": "130,000",
+        "Prediction": "According to the context, a cat has about 130,000 hairs per square inch (or 20,155 hairs per square centimeter)."
+    },
+    {
+        "Query": "How much did Himmy weigh?",
+        "Ground_Truth": "47 pounds",
+        "Prediction": "Himmy, the heaviest cat on record, weighed nearly 47 pounds (21 kg). He died at the age of 10."
+    },
+    {
+        "Query": "How old was Cr\u00e8me Puff at death?",
+        "Ground_Truth": "Thirty eight",
+        "Prediction": "Cr\u00e8me Puff from Austin, Texas, lived until August 6, 2005, which is approximately three days after her 38th birthday. Therefore, she was 37 years old at the time of death."
+    },
+    {
+        "Query": "How much did Tinker Toy weigh?",
+        "Ground_Truth": "One pound",
+        "Prediction": "Tinker Toy weighed one pound, six ounces, which is equivalent to 616 grams."
+    },
+    {
+        "Query": "What was Mr. Pebbles' weight?",
+        "Ground_Truth": "Three pounds",
+        "Prediction": "Mr. Pebbles, a tiniest cat on record, weighed 3 pounds (1.3 kilograms)."
+    },
+    {
+        "Query": "Which cat caught nearly 30,000 mice?",
+        "Ground_Truth": "Towser",
+        "Prediction": "The cat that caught nearly 30,000 mice was Towser, a Scottish cat who made history with her impressive record of mouse-catching."
+    },
+    {
+        "Query": "When were cats introduced into the Americas?",
+        "Ground_Truth": "1750s",
+        "Prediction": "The cats were introduced into the Americas by Europeans in the 1750s to control pests."
+    },
+    {
+        "Query": "When was the first cat show held?",
+        "Ground_Truth": "1871",
+        "Prediction": "The first cat show was held in 1871 at the Crystal Palace in London."
+    },
+    {
+        "Query": "Who was the first cartoon cat?",
+        "Ground_Truth": "Felix",
+        "Prediction": "Felix the Cat was the first cartoon cat, debuting in 1919 as a character created by Otto Messmer and first appearing on the cartoon series \"Mutt and Jeff\" alongside his owner, James Stuart Blackton."
+    },
+    {
+        "Query": "What is a normal cat temperature in \u00b0F?",
+        "Ground_Truth": "100 to 103",
+        "Prediction": "The normal body temperature of a domestic cat falls within the range of 100.5 to 102.5 degrees Fahrenheit, with cats typically experiencing temperatures above 98 degrees Fahrenheit being healthy and those below 100 degrees being sick."
+    },
+    {
+        "Query": "How many bones does a cat have?",
+        "Ground_Truth": "230",
+        "Prediction": "A cat has 230 bones in its body. A human has 206."
+    },
+    {
+        "Query": "What unique pattern does a cat's nose pad have?",
+        "Ground_Truth": "Fingerprint",
+        "Prediction": "A cat's nose pad has a unique pattern similar to human fingerprints, being ridged with about 12 distinct markings on each side of its face."
+    },
+    {
+        "Query": "Up to what temperature can cats tolerate with water?",
+        "Ground_Truth": "133 \u00b0F",
+        "Prediction": "Cats can tolerate temperatures up to 133 \u00b0F when they have ample water."
+    },
+    {
+        "Query": "Name one food toxic to cats.",
+        "Ground_Truth": "Onions",
+        "Prediction": "One common food toxic to cats is chocolate."
+    },
+    {
+        "Query": "Which poll revealed in 2007 that both men and women were equally likely to own a cat?",
+        "Ground_Truth": "Gallup poll",
+        "Prediction": "The 2007 Gallup poll revealed that both men and women were equally likely to own a cat."
+    },
+    {
+        "Query": "How fast does a cat's heart beat?",
+        "Ground_Truth": "110 to 140",
+        "Prediction": "A cat's heart beats approximately at a rate of 110 to 140 beats per minute (bpm)."
+    },
+    {
+        "Query": "Where do cats sweat?",
+        "Ground_Truth": "Paws",
+        "Prediction": "Cats do not have sweat glands over their bodies like humans do, but they do sweat through their paws. This means that cats tend to get moisture on their hands and feet, which can be a nuisance for some owners."
+    },
+    {
+        "Query": "How many kittens can a pair of cats produce in 7 years?",
+        "Ground_Truth": "420,000",
+        "Prediction": "A pair of cats and their offspring could produce up to 420,000 kittens in just seven years."
+    },
+    {
+        "Query": "Which cat has proportionally the largest canines?",
+        "Ground_Truth": "Clouded leopard",
+        "Prediction": "The Ragdoll has proportionally the largest canines among all animals' cats, relative to its body size. Its dagger-like teeth can be as long as 1.8 inches (4.5 cm)."
+    },
+    {
+        "Query": "How much of their waking hours do cats spend cleaning?",
+        "Ground_Truth": "One third",
+        "Prediction": "According to the context, nearly one-third (1/3) of a cat's waking hours are spent cleaning themselves."
+    },
+    {
+        "Query": "How many teeth do grown cats have?",
+        "Ground_Truth": "Thirty",
+        "Prediction": "Grown cats have approximately 30 teeth."
+    },
+    {
+        "Query": "Which cat had over 420 kittens?",
+        "Ground_Truth": "Dusty",
+        "Prediction": "The answer to the question \"Which cat had over 420 kittens?\" from the provided context is Dusty, as she has the known record for the most kittens."
+    },
+    {
+        "Query": "What is the largest cat breed?",
+        "Ground_Truth": "Ragdoll",
+        "Prediction": "The largest cat breed is the Ragdoll. Male Ragdolls weigh between 12 and 20 lbs, while females weigh between 10 and 15 lbs."
+    },
+    {
+        "Query": "What can cats detect before humans?",
+        "Ground_Truth": "Tremors",
+        "Prediction": "Cats are extremely sensitive to vibrations. They are said to detect earthquake tremors 10 or 15 minutes before humans can. Additionally, they can also see in much dimmer light and have a wider peripheral view, but their color vision is worse due to lacking color perception compared to humans."
+    },
+    {
+        "Query": "Have cats undergone major changes in domestication?",
+        "Ground_Truth": "No",
+        "Prediction": "Yes, while it has not undergone significant changes during its domestication process, cats have still undergone some transformations over time due to selective breeding and interactions with humans."
+    },
+    {
+        "Query": "What is a female cat called?",
+        "Ground_Truth": "Queen",
+        "Prediction": "A female cat is called a queen."
+    },
+    {
+        "Query": "What affects Siamese kitten color change?",
+        "Ground_Truth": "Temperature",
+        "Prediction": "Siamese kittens' color change in relation to their body temperature is key to understanding their unique characteristics. As mentioned, if these kittens are left in a very warm room, their points won't darken and they will stay a creamy white due to their bodies being above 98\u00b0F. This highlights the significance of their body temperature in determining their coloration."
+    },
+    {
+        "Query": "How many feral cats are in the U.S.?",
+        "Ground_Truth": "60 million",
+        "Prediction": "There are up to 60 million feral cats in the United States alone."
+    },
+    {
+        "Query": "How old was Kitty when she gave birth at her oldest?",
+        "Ground_Truth": "Thirty",
+        "Prediction": "Kitty's age at the time of giving birth was 30 years old, which corresponds to two thirds of a human being's average life expectancy of around 96 years."
+    },
+    {
+        "Query": "How far did Hamlet travel?",
+        "Ground_Truth": "373,000 miles",
+        "Prediction": "Hamlet, the most traveled cat, had traveled nearly 373,000 miles (600,000 km) while on a flight. He hid for seven weeks behind a pane in an embassy in Moscow, Russia, where he was discovered by Russian spies who were hiding microphones. This incident occurred after Hamlet escaped from his carrier during a flight and spent nearly eight weeks hidden behind a pane."
+    },
+    {
+        "Query": "What was the most expensive hybrid cat named?",
+        "Ground_Truth": "Zeus",
+        "Prediction": "The most expensive hybrid cat, Zeus, is an Asian Leopard cat (ALC)-Domestic Shorthair (DSH) hybrid, who had an asking price of \u00a3100,000 ($154,000)."
+    },
+    {
+        "Query": "Who survived a fall from the 16th floor?",
+        "Ground_Truth": "Andy",
+        "Prediction": "The human Andy survived a non-fatal fall from the 16th floor of an apartment building (about 200 ft.) and is still alive."
+    },
+    {
+        "Query": "Who was left \u00a315 million?",
+        "Ground_Truth": "Blackie",
+        "Prediction": "Blackie, the richest cat, was left \u00a315 million by his owner, Ben Rea."
+    },
+    {
+        "Query": "Why are back claws less sharp?",
+        "Ground_Truth": "Wear",
+        "Prediction": "The reason back claws on a cat are not as sharp as front claws is because they do not retract. Instead of retracting like their front claw counterparts, the back claws remain extended, leading to wear and tear over time. This means that even though they may look similar in shape and structure, they lack the sharpness found in their front paws."
+    },
+    {
+        "Query": "How many toes on each front paw?",
+        "Ground_Truth": "Five",
+        "Prediction": "There are five toes on each front paw, but only four toes on each back paw."
+    },
+    {
+        "Query": "What is the term for extra toes on cats?",
+        "Ground_Truth": "Polydactyl",
+        "Prediction": "Polydactyly refers to an abnormal condition where a cat is born with additional toes. These extra toes are present in some individuals but not others, and they do not pose any harm to the cat. As a result, they require regular maintenance of their claws through trimming."
+    },
+    {
+        "Query": "What kind of coat do cats have?",
+        "Ground_Truth": "True fur",
+        "Prediction": "Cats have both an undercoat and an outer coat that are true furs, which means they contain both a soft under layer and a longer, coarser outer layer."
+    },
+    {
+        "Query": "What color are kittens' eyes when they first open?",
+        "Ground_Truth": "Blue",
+        "Prediction": "When newborn kittens first open their eyes, they typically appear blue. This is because the pupils are initially small and closed. However, as the kitten grows and develops, the eye color can change over a period of months to reach its final color."
+    },
+    {
+        "Query": "Do most cats have eyelashes?",
+        "Ground_Truth": "No",
+        "Prediction": "Most cats do not have eyelashes; they are smooth over their eyes to protect the sensitive areas of their face from dust and debris."
+    },
+    {
+        "Query": "What is a cat's inner-eyelid called?",
+        "Ground_Truth": "Nictitating membrane",
+        "Prediction": "The inner-eyelid of a cat is commonly referred to as the nictitating membrane."
+    },
+    {
+        "Query": "What can a cat not see directly?",
+        "Ground_Truth": "Under nose",
+        "Prediction": "A cat cannot see directly under its nose because it does not have an eyelid over that area to protect its eyes from dryness and damage. Additionally, most cats do not have eyelashes on their noses."
+    },
+    {
+        "Query": "What do large round pupils indicate in a cat?",
+        "Ground_Truth": "Fear",
+        "Prediction": "Large round pupils in a cat often indicate the animal is feeling frightened or excited. When a cat's heart rate increases, blood vessels near the surface of the eye dilate, causing the pupil to expand and become larger. This dilation can lead to a noticeable widening of the round opening in the iris, giving the appearance of large, round pupils."
+    },
+    {
+        "Query": "Which colors can cats see?",
+        "Ground_Truth": "Blue green red",
+        "Prediction": "Cats are believed to be color blind, but recent studies have shown that they can actually see blue, green, and red colors. The gene responsible for orange coat color is sexed linked and located on the X sex chromosome, with females having two X chromosomes that may display either orange or black colors. However, only males need all or part of both female X chromosomes to inherit this condition."
+    },
+    {
+        "Query": "What disability is common in white cats with blue eyes?",
+        "Ground_Truth": "Deafness",
+        "Prediction": "Cats that have white fur and skin on their ears are prone to sunburn due to frequent exposure to sunlight. Frequent sunburns can lead to skin cancer, so it is recommended to take preventive measures such as keeping them indoors. Additionally, many white cats require surgery to remove all or part of a cancerous ear if they experience this condition."
+    },
+    {
+        "Query": "What are white cats' ears prone to?",
+        "Ground_Truth": "Sunburn",
+        "Prediction": "White cats with skin on their ears are very prone to sunburn. Frequent sunburns can lead to skin cancer. Many white cats need surgery to remove all or part of a cancerous ear, as this can prevent further damage and prevent the development of skin cancer. Preventive measures include keeping them indoors to protect from direct sunlight."
+    },
+    {
+        "Query": "How high can a cat jump relative to its height?",
+        "Ground_Truth": "Seven times",
+        "Prediction": "A cat can jump up to seven times its own height in the air."
+    },
+    {
+        "Query": "What absorbs landing shocks in cats?",
+        "Ground_Truth": "Footpads",
+        "Prediction": "The cat's footpads absorb the shocks of the landing when the cat jumps."
+    },
+    {
+        "Query": "Why can cats squeeze through small spaces?",
+        "Ground_Truth": "No collarbone",
+        "Prediction": "Cats lack a true collarbone, which allows them to generally fit into any space with their heads. They have evolved this ability due to the absence of a true collarbone, enabling them to squeeze through openings that other animals could not fit through."
+    },
+    {
+        "Query": "How often might a female cat have kittens without control?",
+        "Ground_Truth": "Every four months",
+        "Prediction": "A female cat can typically have between one and nine kittens in their lifetime. The average litter size is around three to seven kittens every four months, resulting in approximately 420-1,160 kittens over the course of a few years if left to her own devices, as has been recorded for Dusty the cat. This population control method using neutering and spaying can significantly reduce unwanted litters and help manage feline populations more effectively."
+    },
+    {
+        "Query": "How long is a cat pregnant?",
+        "Ground_Truth": "58 to 65 days",
+        "Prediction": "A cat is typically pregnant for about two months, which is equivalent to approximately sixty-five days."
+    },
+    {
+        "Query": "Who teaches kittens to use the litter box?",
+        "Ground_Truth": "Mother",
+        "Prediction": "The answer is Mother cats."
+    },
+    {
+        "Query": "What shapes a kitten's later personality?",
+        "Ground_Truth": "Early treatment",
+        "Prediction": "The way you treat kittens in the early stages of its life will render it's personality traits later in life. This suggests that kittens are influenced by their early treatment, particularly during those critical periods between birth and six months old when they have around 26 temporary teeth that would eventually be lost as they mature into adult cats."
+    },
+    {
+        "Query": "Are cats social animals?",
+        "Ground_Truth": "Yes",
+        "Prediction": "Yes, according to the text, cats are social animals. They respond and answer to speech, seem to enjoy human companionship, and rub against people for affection as well as to mark territory with scent glands around their face."
+    },
+    {
+        "Query": "What is the average lifespan of a domestic cat?",
+        "Ground_Truth": "Fourteen years",
+        "Prediction": "The average life span of a domestic cat is typically considered to be around 14 years."
+    },
+    {
+        "Query": "What does neutering do to lifespan?",
+        "Ground_Truth": "Extends years",
+        "Prediction": "Neutering a cat extends its life span by two or three years. This is typically achieved through surgical intervention where the animal's reproductive organs are altered, preventing it from becoming pregnant and giving birth. The procedure can extend the average lifespan of a domestic cat significantly, typically between 14 to 20 years, as well as extend their typical lifespan when not spayed or neutered by two or three years."
+    },
+    {
+        "Query": "Do cats get cancer?",
+        "Ground_Truth": "Yes",
+        "Prediction": "Yes, many times this disease can be treated successfully."
+    },
+    {
+        "Query": "Can cats taste sweets?",
+        "Ground_Truth": "No",
+        "Prediction": "No, humans cannot taste sweets."
+    },
+    {
+        "Query": "What must cats have in their diet?",
+        "Ground_Truth": "Fat",
+        "Prediction": "Cats require a diet rich in fat to sustain them, as they are unable to produce it on their own. Foods that should not be given to cats include onions, garlic, green tomatoes, raw potatoes, chocolate, grapes, and raisins. On the other hand, milk is safe for cats, but excessive consumption can lead to upset stomachs and gas. Additionally, feeding dog food or canned tuna not specifically intended for humans can cause malnutrition in cats due to the presence of toxic substances such as Tylenol and aspirin."
+    },
+    {
+        "Query": "Name one houseplant poisonous to cats.",
+        "Ground_Truth": "Ivy",
+        "Prediction": "English Ivy."
+    },
+    {
+        "Query": "Name a substance poisonous to cats.",
+        "Ground_Truth": "Tylenol",
+        "Prediction": "Tylenol is a substance that is extremely toxic to cats."
+    },
+    {
+        "Query": "What does cow's milk cause in many cats?",
+        "Ground_Truth": "Diarrhea",
+        "Prediction": "Many cats cannot properly digest cow\u2019s milk. Milk and milk products give them diarrhea."
+    },
+    {
+        "Query": "What is a cat food meal equal to in mice?",
+        "Ground_Truth": "Five mice",
+        "Prediction": "A cat food meal is equivalent to about five mice."
+    },
+    {
+        "Query": "How can cats get tapeworms?",
+        "Ground_Truth": "Eating fleas",
+        "Prediction": "Cats can get tapeworms from eating fleas, mice, or other small animals that live in their environment, such as cat litter boxes. They also sometimes contract tapeworms by eating infected raw or rare beef. Additionally, pregnant women and people with a depressed immune system may be at risk of getting Toxoplasmosis, a protozoan disease spread through the feces of cats, from handling cat waste."
+    },
+    {
+        "Query": "What should you do if your cat catches a mouse?",
+        "Ground_Truth": "Take away",
+        "Prediction": "If your cat catches a mouse, it is best to take away the prize from it."
+    },
+    {
+        "Query": "What rare worm can cats contract?",
+        "Ground_Truth": "Heart worms",
+        "Prediction": "Cats can contract canine heart worms and tapeworms, although these are relatively rare occurrences. They may also be at risk for getting Toxoplasmosis, which is a protozoan disease caused by eating raw or undercooked beef. Additionally, some cases have been reported of feline immunodeficiency virus (FIV) and feline leukemia virus (FeLV), although these are not directly linked to worms in the same way that canine heartworms and tapeworms are."
+    },
+    {
+        "Query": "Which chromosome carries the orange coat gene?",
+        "Ground_Truth": "X",
+        "Prediction": "The X chromosome is responsible for carrying the orange coat gene."
+    },
+    {
+        "Query": "What is rare and sterile in male cats?",
+        "Ground_Truth": "Orange black",
+        "Prediction": "Male cats with all or part of both female X chromosomes have a form of AIDS that causes them to be sterile. This unusual sex chromosome combination renders them infertile."
+    },
+    {
+        "Query": "Do cats have AB blood groups?",
+        "Ground_Truth": "Yes",
+        "Prediction": "Yes, cats also have AB blood groups similar to humans."
+    },
+    {
+        "Query": "What serious disease exists in cats?",
+        "Ground_Truth": "AIDS",
+        "Prediction": "A form of AIDS exists in cats, specifically Toxoplasmosis."
+    },
+    {
+        "Query": "What determines Siamese point color?",
+        "Ground_Truth": "Heat",
+        "Prediction": "The color of the points in Siamese cats is determined by their body temperature, with cool areas being darker. Additionally, Siamese kittens are born white because of the heat inside the mother's uterus before birth and can darken to either orange or black based on their genetics and overall health. The gene responsible for the orange coat color is sexed linked, specifically located on the X sex chromosome, and may display orange or black depending on the individual cat's genetic makeup."
+    },
+    {
+        "Query": "Why are Siamese kittens born white?",
+        "Ground_Truth": "Uterus heat",
+        "Prediction": "Siamese kittens are born white because of the heat inside their mother's uterus before birth, which keeps their hair from darkening on the points. This is a natural process that occurs due to the mother's body temperature and its effect on the developing kittens' coats."
+    },
+    {
+        "Query": "What are cat-allergic people actually reacting to?",
+        "Ground_Truth": "Saliva dander",
+        "Prediction": "Cat-allergic people react to either cat saliva or cat dander. Studies have shown that the allergen in cats is related to their scent glands. Specifically, it is believed that the secretion from the scent glands on a cat's faces and tails contains the allergen."
+    },
+    {
+        "Query": "Which cats produce the most allergen?",
+        "Ground_Truth": "Entire males",
+        "Prediction": "Entire male cats generate the most scent, which is also the allergen."
+    },
+    {
+        "Query": "How do cats perceive humans?",
+        "Ground_Truth": "Big cats",
+        "Prediction": "According to the context, a cat perceives humans through scent glands around its face and by rubbing against people. The tail area and paws also carry the cat's scent. This suggests that cats have a strong sense of smell for detecting human scent, but their visual perception is limited compared to humans."
+    },
+    {
+        "Query": "What dental issues are cats subject to?",
+        "Ground_Truth": "Gum disease",
+        "Prediction": "Cats are subject to gum disease and dental caries. They should have their teeth cleaned by the vet or the cat dentist once a year, as recommended for regular check-ups. Additionally, they may experience dental caries due to poor oral hygiene, which can lead to infections and other complications if left untreated."
+    },
+    {
+        "Query": "What disease can pregnant women risk from cat feces?",
+        "Ground_Truth": "Toxoplasmosis",
+        "Prediction": "Pregnant women should avoid touching the litter box of their cats because it may contain Toxoplasmosis, a protozoan disease that can cause illness in humans. Pregnant women and people with a depressed immune system are particularly at risk."
+    },
+    {
+        "Query": "What is the ancestor of domestic cats?",
+        "Ground_Truth": "African Wildcat",
+        "Prediction": "The ancestor of all domestic cats is the African Wild Cat which still exists today."
+    },
+    {
+        "Query": "What was the punishment for killing a cat in Egypt?",
+        "Ground_Truth": "Death",
+        "Prediction": "Killing a cat in ancient Egypt was punishable by death."
+    },
+    {
+        "Query": "What did Egyptians place in cat tombs?",
+        "Ground_Truth": "Embalmed mice",
+        "Prediction": "In ancient Egyptian tombs, they placed mummified mice."
+    },
+    {
+        "Query": "What happened to cats in the Festival of Saint John?",
+        "Ground_Truth": "Burned",
+        "Prediction": "During the Festival of Saint John, cats were burned alive in town squares as part of a medieval tradition. This practice was associated with witchcraft and occurred on St. John's Day in Europe."
+    },
+    {
+        "Query": "When was the first cat show?",
+        "Ground_Truth": "1871",
+        "Prediction": "The first cat show was held in 1871 at the Crystal Palace in London."
+    },
+    {
+        "Query": "How many distinct cat breeds exist today?",
+        "Ground_Truth": "About 100",
+        "Prediction": "There are approximately 100 distinct breeds of domestic cats in the world."
+    },
+    {
+        "Query": "What helps cats return home?",
+        "Ground_Truth": "Homing ability",
+        "Prediction": "The ability of a cat to find its way home is called \"psi-traveling.\" Experts think cats either use the angle of the sunlight to find their way or that cats have magnetized cells in their brains that act as compasses. Some also attribute this trait to a cat's biological clock, which uses the angle of the sun and the Earth's magnetic field to navigate back home."
+    },
+    {
+        "Query": "Why do cats bury their feces?",
+        "Ground_Truth": "Hide trails",
+        "Prediction": "Cats bury their feces to cover their trails from predators."
+    },
+    {
+        "Query": "How long do cats sleep per day?",
+        "Ground_Truth": "16 to 18 hours",
+        "Prediction": "Cats typically spend 16 to 18 hours per day sleeping, which equates to nearly two and three-quarter (2.75) or almost three years of their waking lives, depending on the duration of each cat's lifespan."
+    },
+    {
+        "Query": "What organ helps cats smell besides the nose?",
+        "Ground_Truth": "Jacobson's organ",
+        "Prediction": "Cats have a Jacobson's organ located in their upper surface of the mouth. This additional organ allows them to detect pheromones and other scents that are not detected by their nasal organs."
+    },
+    {
+        "Query": "Why should tap water sit for 24 hours before giving it to a cat?",
+        "Ground_Truth": "Chlorine irritates nose",
+        "Prediction": "The chlorine in fresh tap water can irritate sensitive parts of a cat's nose and cause other health issues if given to them too quickly. This is because the chlorine can damage the lining of their nostrils, leading to discomfort and potentially even infections. Letting the tap water sit for 24 hours allows it to neutralize some of this chlorine, reducing the risk of irritation and related problems."
+    }
+]
